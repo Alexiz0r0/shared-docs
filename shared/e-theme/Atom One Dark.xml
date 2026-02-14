@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme id="4001" name="Atom One Dark" modified="2024-09-21" author="Eclipse Themes" type="dark" ect-id="b450688e-3805-490c-b4db-7b7463a1ba4e">
+
+    <!-- Core Editor UI -->
+    <background color="#282C34"/>
+    <commentTaskTag color="#E06C75"/>
+    <currentLine color="#2C323C"/>
+    <deletionIndication color="#E06C75"/>
+    <deprecatedMember color="#828997" strikethrough="true"/>
+    <filteredSearchResultIndication color="#343C47"/>
+    <foreground color="#ABB2BF"/>
+    <javadoc color="#5C6370" italic="true"/>
+    <javadocKeyword color="#C678DD" italic="true"/>
+    <javadocTag color="#C678DD" italic="true"/>
+    <lineNumber color="#4B5363"/>
+    <occurrenceIndication color="#343C47"/>
+    <parameterVariable color="#56B6C2"/>
+    <searchResultIndication color="#343C47"/>
+    <selectionBackground color="#3E4451"/>
+    <singleLineComment color="#5C6370" italic="true"/>
+    <sourceHoverBackground color="#252830"/>
+    <staticFinalField color="#D19A66"/>
+    <typeArgument color="#56B6C2"/>
+    <typeParameter color="#56B6C2"/>
+    <writeOccurrenceIndication color="#343C47"/>
+    <xmlComment color="#5C6370" italic="true"/>
+
+    <!-- Comments & Documentation -->
+    <multiLineComment color="#5C6370" italic="true"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#ABB2BF"/>
+    <keyword color="#C678DD"/>
+    <operator color="#ABB2BF"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#D19A66"/>
+    <string color="#98C379"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <constant color="#D19A66"/>
+    <field color="#E06C75"/>
+    <localVariable color="#E06C75"/>
+    <localVariableDeclaration color="#E06C75"/>
+    <staticField color="#D19A66"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <inheritedMethod color="#61AFEF"/>
+    <method color="#61AFEF"/>
+    <methodDeclaration color="#61AFEF"/>
+    <staticMethod color="#61AFEF"/>
+
+    <!-- Syntax: Types & Structures -->
+    <class color="#E5C07B"/>
+    <enum color="#98C379"/>
+    <interface color="#E5C07B"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#E06C75"/>
+
+    <!-- Markup (XML/HTML) -->
+    <xmlAttribute color="#D19A66"/>
+    <xmlTag color="#E06C75"/>
+</colorTheme>

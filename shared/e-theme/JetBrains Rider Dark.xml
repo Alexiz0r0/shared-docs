@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme ect-id="461294c9-acd2-4c4b-982f-9a355bf803a4" name="JetBrains Rider Dark" author="Ahmed Hatem" website="https://github.com/ahatem" type="dark" modified="2025-10-13T20:40:22.915Z">
+
+    <!-- Core Editor UI -->
+    <background color="#262626"/>
+    <currentLine color="#202424"/>
+    <foreground color="#bdbdbd"/>
+    <lineNumber color="#858585"/>
+    <selectionBackground color="#08335e"/>
+    <selectionForeground color="#bdbdbd"/>
+
+    <!-- Editor Highlights & Features -->
+    <filteredSearchResult color="#515c6a"/>
+    <findScope color="#3a3d4166"/>
+    <matchingBracket color="#888888"/>
+    <occurrence color="#575757b8"/>
+    <searchResult color="#515c6a"/>
+    <textOccurrence color="#575757b8"/>
+    <writeOccurrence color="#004972b8"/>
+
+    <!-- Source Control (Diff) -->
+    <addedLine color="#587c0c"/>
+    <modifiedLine color="#0c7d9d"/>
+    <removedLine color="#94151b"/>
+
+    <!-- Debugger -->
+    <debugCallStack color="#2b2b2b"/>
+
+    <!-- Diagnostics & Status -->
+    <deprecated color="#737c73" strikethrough="true"/>
+    <error color="#ff5647"/>
+
+    <!-- Comments & Documentation -->
+    <comment color="#85C46C" italic="true"/>
+    <doc color="#85C46C" italic="true"/>
+    <docLink color="#5a89da"/>
+    <docTag color="#85C46C" bold="true"/>
+    <docXmlTag color="#C191FF"/>
+    <multiLineComment color="#85C46C" italic="true"/>
+    <taskTag color="#85C46C" bold="true"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#bdbdbd"/>
+    <directive color="#6C95EB"/>
+    <keyword color="#6C95EB"/>
+    <operator color="#bdbdbd"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#ED94C0"/>
+    <string color="#C9A26D"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <argument color="#bdbdbd"/>
+    <constant color="#6C95EB" bold="true"/>
+    <field color="#66c3cc"/>
+    <inheritedField color="#66c3cc"/>
+    <key color="#66c3cc"/>
+    <localVariable color="#bdbdbd"/>
+    <localVariableDeclaration color="#bdbdbd"/>
+    <staticField color="#a292a3" italic="true"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <abstractMethod color="#39CC8F"/>
+    <inheritedMethod color="#39CC8F"/>
+    <method color="#39CC8F"/>
+    <methodDeclaration color="#39CC8F"/>
+    <staticMethod color="#39CC8F" italic="true"/>
+
+    <!-- Syntax: Types & Structures -->
+    <abstractClass color="#C191FF"/>
+    <class color="#C191FF"/>
+    <enum color="#C191FF" italic="true"/>
+    <interface color="#C191FF"/>
+    <namespace color="#C191FF"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#C191FF" italic="true"/>
+    <annotationKey color="#85c46c"/>
+    <macro color="#6C95EB"/>
+    <macroDeclaration color="#6C95EB"/>
+    <templateArgument color="#C191FF"/>
+    <templateParameter color="#C191FF"/>
+
+    <!-- Markup (XML/HTML) -->
+    <xmlAttribute color="#85c46c"/>
+    <xmlDirective color="#C191FF"/>
+    <xmlTag color="#C191FF"/>
+</colorTheme>

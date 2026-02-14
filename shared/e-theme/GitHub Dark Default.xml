@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme id="5001" name="GitHub Dark Default" modified="2024-09-21" author="Eclipse Themes" type="dark" ect-id="3c37b098-4642-4452-8db7-861de01ff970">
+
+    <!-- Core Editor UI -->
+    <background color="#0d1117"/>
+    <commentTaskTag color="#ff7b72" bold="true"/>
+    <currentLine color="#161b22"/>
+    <deletionIndication color="#f85149"/>
+    <deprecatedMember color="#6e7681" strikethrough="true"/>
+    <filteredSearchResultIndication color="#3d444d"/>
+    <foreground color="#e6edf3"/>
+    <javadoc color="#8b949e" italic="true"/>
+    <javadocKeyword color="#79c0ff"/>
+    <javadocLink color="#79c0ff"/>
+    <javadocTag color="#79c0ff"/>
+    <lineNumber color="#6e7681"/>
+    <occurrenceIndication color="#3d444d"/>
+    <parameterVariable color="#ffa657"/>
+    <searchResultIndication color="#3d444d"/>
+    <selectionBackground color="#264f78"/>
+    <selectionForeground color="#e6edf3"/>
+    <singleLineComment color="#8b949e" italic="true"/>
+    <sourceHoverBackground color="#161b22"/>
+    <staticFinalField color="#ffa657"/>
+    <typeArgument color="#79c0ff"/>
+    <typeParameter color="#79c0ff"/>
+    <writeOccurrenceIndication color="#484f58"/>
+    <xmlComment color="#8b949e" italic="true"/>
+
+    <!-- Editor Highlights & Features -->
+    <findScope color="#3d444d"/>
+
+    <!-- Comments & Documentation -->
+    <multiLineComment color="#8b949e" italic="true"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#e6edf3"/>
+    <keyword color="#ff7b72" bold="true"/>
+    <operator color="#ff7b72"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#a5f3fc"/>
+    <string color="#a5f3fc"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <constant color="#79c0ff"/>
+    <field color="#e6edf3"/>
+    <localVariable color="#e6edf3"/>
+    <localVariableDeclaration color="#e6edf3"/>
+    <staticField color="#ffa657"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <abstractMethod color="#d2a8ff"/>
+    <inheritedMethod color="#d2a8ff"/>
+    <method color="#d2a8ff"/>
+    <methodDeclaration color="#d2a8ff"/>
+    <staticMethod color="#d2a8ff"/>
+
+    <!-- Syntax: Types & Structures -->
+    <abstractClass color="#79c0ff"/>
+    <class color="#79c0ff"/>
+    <enum color="#7ee787"/>
+    <interface color="#79c0ff"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#7ee787"/>
+
+    <!-- Markup (XML/HTML) -->
+    <xmlAttribute color="#ffa657"/>
+    <xmlTag color="#7ee787"/>
+</colorTheme>

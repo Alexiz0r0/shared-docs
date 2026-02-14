@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme ect-id="bd59aa58-4aa4-45f7-8863-4c08168df731" name="Visual Studio Dark 2" author="Alexandertv22" website="" type="dark" modified="2025-12-10T08:28:39.419Z">
+
+    <!-- Core Editor UI -->
+    <background color="#191A25"/>
+    <currentLine color="#282828"/>
+    <foreground color="#D4D4D4"/>
+    <lineNumber color="#858585"/>
+    <selectionBackground color="#263C50"/>
+
+    <!-- Editor Highlights & Features -->
+    <filteredSearchResult color="#083D5A"/>
+    <occurrence color="#083D5A"/>
+    <searchResult color="#083D5A"/>
+    <writeOccurrence color="#083D5A"/>
+
+    <!-- Source Control (Diff) -->
+    <removedLine color="#F44747"/>
+
+    <!-- Diagnostics & Status -->
+    <deprecated color="#808080" strikethrough="true"/>
+
+    <!-- Comments & Documentation -->
+    <comment color="#73836D"/>
+    <doc color="#73836D"/>
+    <docLink color="#4A6241"/>
+    <docTag color="#436B34"/>
+    <docXmlTag color="#436B34"/>
+    <multiLineComment color="#73836D"/>
+    <taskTag color="#63AF47" bold="true"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#D4D4D4"/>
+    <directive color="#DC7777"/>
+    <keyword color="#DC7777"/>
+    <operator color="#D4D4D4"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#B5CEA8"/>
+    <string color="#CE9178"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <argument color="#9CDCFE"/>
+    <constant color="#4FC1FF" italic="true"/>
+    <field color="#9CDCFE"/>
+    <localVariable color="#9CDCFE"/>
+    <localVariableDeclaration color="#9CDCFE"/>
+    <staticField color="#9CDCFE"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <inheritedMethod color="#DCDCAA"/>
+    <method color="#DCDCAA"/>
+    <methodDeclaration color="#DCDCAA"/>
+    <staticMethod color="#DCDCAA"/>
+
+    <!-- Syntax: Types & Structures -->
+    <class color="#4EC9B0"/>
+    <enum color="#4EC9B0"/>
+    <interface color="#4EC9B0"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#ABA05C" italic="true"/>
+    <templateArgument color="#4EC9B0"/>
+    <templateParameter color="#4EC9B0"/>
+
+    <!-- Markup (XML/HTML) -->
+    <xmlAttribute color="#9CDCFE"/>
+    <xmlTag color="#569CD6"/>
+</colorTheme>

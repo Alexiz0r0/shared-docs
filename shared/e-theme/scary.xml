@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme ect-id="37ab9370-d9ed-4761-85ae-2014d12fae23" name="scary" author="Dylan Thomas" website="" type="dark" modified="2025-10-10T00:26:49.890Z">
+
+    <!-- Core Editor UI -->
+    <background color="#1a1016"/>
+    <currentLine color="#271854"/>
+    <foreground color="#317c87"/>
+    <lineNumber color="#317c87"/>
+    <selectionBackground color="#317c87"/>
+    <selectionForeground color="#74c99e"/>
+
+    <!-- Editor Highlights & Features -->
+    <filteredSearchResult color="#74c99e"/>
+    <findScope color="#317c87"/>
+    <matchingBracket color="#f6dbba"/>
+    <occurrence color="#74c99e"/>
+    <searchResult color="#317c87"/>
+    <textOccurrence color="#317c87"/>
+    <writeOccurrence color="#317c87"/>
+
+    <!-- Source Control (Diff) -->
+    <addedLine color="#271854"/>
+    <modifiedLine color="#271854"/>
+    <removedLine color="#271854"/>
+
+    <!-- Debugger -->
+    <currentInstructionPointer color="#271854"/>
+    <debugCallStack color="#271854"/>
+
+    <!-- Diagnostics & Status -->
+    <deprecated color="#5e2052" strikethrough="true"/>
+    <error color="#b13353"/>
+
+    <!-- Comments & Documentation -->
+    <comment color="#f6dbba"/>
+    <doc color="#f6dbba"/>
+    <docLink color="#f6dbba" italic="true"/>
+    <docTag color="#f6dbba" bold="true"/>
+    <docXmlTag color="#74c99e"/>
+    <multiLineComment color="#f6dbba"/>
+    <taskTag color="#f6dbba" bold="true"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#f6dbba"/>
+    <directive color="#f6dbba"/>
+    <keyword color="#b13353"/>
+    <operator color="#5e2052" bold="true"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#74c99e"/>
+    <string color="#74c99e"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <argument color="#db604c"/>
+    <constant color="#db604c" bold="true" italic="true"/>
+    <field color="#db604c"/>
+    <inheritedField color="#db604c"/>
+    <key color="#db604c"/>
+    <localVariable color="#db604c"/>
+    <localVariableDeclaration color="#db604c"/>
+    <staticField color="#db604c" italic="true"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <abstractMethod color="#317c87"/>
+    <inheritedMethod color="#317c87"/>
+    <method color="#317c87"/>
+    <methodDeclaration color="#317c87"/>
+    <staticMethod color="#317c87" italic="true"/>
+
+    <!-- Syntax: Types & Structures -->
+    <abstractClass color="#317c87"/>
+    <class color="#317c87"/>
+    <enum color="#317c87" italic="true"/>
+    <interface color="#317c87"/>
+    <namespace color="#317c87"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#74c99e" italic="true"/>
+    <annotationKey color="#74c99e"/>
+    <macro color="#74c99e"/>
+    <macroDeclaration color="#74c99e"/>
+    <templateArgument color="#b13353"/>
+    <templateParameter color="#db604c"/>
+</colorTheme>

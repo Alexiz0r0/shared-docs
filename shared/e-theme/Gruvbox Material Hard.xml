@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme author="bob lepetit" id="1758274409193" name="Gruvbox Material Hard" ect-id="29adae26-8c97-4a63-af2c-10f120acf61c">
+
+    <!-- Core Editor UI -->
+    <background color="#1d2021"/>
+    <commentTaskTag color="#e78a4e" bold="true" italic="false" underline="false" strikethrough="false"/>
+    <currentLine color="#1e1f1f"/>
+    <deletionIndication color="#ea6962" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <deprecatedMember color="#ea6962" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <filteredSearchResultIndication color="#d8a657"/>
+    <foreground color="#d4be98"/>
+    <javadoc color="#928374" bold="false" italic="true" underline="false" strikethrough="false"/>
+    <javadocKeyword color="#a9b665" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <javadocLink color="#A99C8C" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <javadocTag color="#d8a657" bold="true" italic="true" underline="false" strikethrough="false"/>
+    <lineNumber color="#504945"/>
+    <occurrenceIndication color="#393432"/>
+    <parameterVariable color="#7daea3" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <searchResultIndication color="#d8a657"/>
+    <selectionBackground color="#504945"/>
+    <selectionForeground color="#d4be98"/>
+    <singleLineComment color="#928374" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <sourceHoverBackground color="#393432"/>
+    <staticFinalField color="#7daea3" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <typeArgument color="#d8a657" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <typeParameter color="#d8a657" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <writeOccurrenceIndication color="#0d3138"/>
+
+    <!-- Editor Highlights & Features -->
+    <findScope color="#2e3b3b"/>
+
+    <!-- Comments & Documentation -->
+    <multiLineComment color="#928374" bold="false" italic="false" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#9a8c7c" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <keyword color="#e78a4e" bold="true" italic="false" underline="false" strikethrough="false"/>
+    <operator color="#e78a4e" bold="false" italic="false" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#d3869b" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <string color="#89b482" bold="false" italic="true" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <constant color="#e78a4e" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <field color="#7daea3" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <localVariable color="#a89984" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <localVariableDeclaration color="#a89984" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <staticField color="#7daea3" bold="false" italic="false" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <abstractMethod color="#a9b665" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <inheritedMethod color="#a9b665" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <method color="#a9b665" bold="false" italic="false" underline="false" strikethrough="false"/>
+    <methodDeclaration color="#a9b665" bold="true" italic="false" underline="false" strikethrough="false"/>
+    <staticMethod color="#a9b665" bold="false" italic="false" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Types & Structures -->
+    <class color="#d8a657" bold="true" italic="false" underline="false" strikethrough="false"/>
+    <enum color="#ea6962" bold="false" italic="true" underline="false" strikethrough="false"/>
+    <interface color="#d8a657" bold="false" italic="false" underline="false" strikethrough="false"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#32302f" bold="false" italic="false" underline="false" strikethrough="false"/>
+</colorTheme>

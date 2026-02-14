@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colorTheme ect-id="28200f4e-d816-48a8-a17a-b1f2e03aa73b" name="sublime text5" author="DavidDeNicola" website="" type="dark" modified="2025-11-20T22:10:11.416Z">
+
+    <!-- Core Editor UI -->
+    <background color="#2A3036"/>
+    <currentLine color="#302B2B"/>
+    <foreground color="#ffffff"/>
+    <lineNumber color="#626262"/>
+    <selectionBackground color="#0859D3"/>
+    <selectionForeground color="#FDFDFD"/>
+
+    <!-- Editor Highlights & Features -->
+    <filteredSearchResult color="#D8D8D8"/>
+    <findScope color="#1e789b"/>
+    <occurrence color="#484848"/>
+    <searchResult color="#D8D8D8"/>
+    <writeOccurrence color="#335a72"/>
+
+    <!-- Source Control (Diff) -->
+    <removedLine color="#863C43"/>
+
+    <!-- Diagnostics & Status -->
+    <deprecated color="#ab1f36"/>
+
+    <!-- Comments & Documentation -->
+    <comment color="#a6acb9"/>
+    <doc color="#a5acb9"/>
+    <docLink color="#A99C8C"/>
+    <docTag color="#9A8C7C"/>
+    <docXmlTag color="#ed5f67"/>
+    <multiLineComment color="#a6acba"/>
+    <taskTag color="#a6acb9"/>
+
+    <!-- Syntax: Keywords & Operators -->
+    <bracket color="#F9FAF4"/>
+    <keyword color="#ec5f67"/>
+    <operator color="#f97b58"/>
+
+    <!-- Syntax: Literals (Strings, Numbers) -->
+    <number color="#ed932a"/>
+    <string color="#97c795"/>
+
+    <!-- Syntax: Variables & Identifiers -->
+    <argument color="#ee932b"/>
+    <constant color="#eb5f66"/>
+    <field color="#f7f7f7"/>
+    <localVariable color="#FAF8F3"/>
+    <localVariableDeclaration color="#d8dee9"/>
+    <staticField color="#8ddaf8"/>
+
+    <!-- Syntax: Functions & Methods -->
+    <abstractMethod color="#80F6A7"/>
+    <inheritedMethod color="#CDF668"/>
+    <method color="#d8dee9"/>
+    <methodDeclaration color="#5fb4b4"/>
+    <staticMethod color="#d9dee9"/>
+
+    <!-- Syntax: Types & Structures -->
+    <class color="#5c99d6" italic="true"/>
+    <enum color="#CC81BA" italic="true"/>
+    <interface color="#80F2F6"/>
+
+    <!-- Syntax: Meta & Advanced Constructs -->
+    <annotation color="#BFBFBF"/>
+    <templateArgument color="#D7837F"/>
+    <templateParameter color="#bfa4a4"/>
+</colorTheme>
